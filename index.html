@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job application form</title>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <form>
+        <input type="text" name="fullname" placeholder="Enter your full name" required><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br>
+        <input type="tel" name="phone_num" placeholder="Enter your phone number" required>
+        <p>Gender</p>
+        <label>
+            <input type="radio" name="gender" value="male" required> Male
+        </label>
+        <label>
+            <input type="radio" name="gender" value="female" required> Female
+        </label>
+        <p>Skill</p>
+        <label>
+            <input type="checkbox" name="skill" value="ms_office"> MS Office
+        </label>
+        <label>
+            <input type="checkbox" name="skill" value="frontend"> Frontend
+        </label>
+        <label>
+            <input type="checkbox" name="skill" value="backend"> Backend
+        </label>
+        <p>Experience</p>
+        <select name="exp" required>
+            <option value="">--- Select Experience ---</option>
+            <option value="0-1">0-1 years</option>
+            <option value="1-2">1-2 years</option>
+            <option value="2-3">2-3 years</option>
+            <option value="3-5">3-5 years</option>
+            <option value="5+">5+ years</option>
+        </select>
+        <p>Upload Resume</p>
+        <input type="file" name="resume">
+        <p><input type="submit" value="Submit"></p>
+    </form>
+</body>
+</html>
